@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636598226606",
+    "project_id": "bdcrudpapeleria",
+    "storage_bucket": "bdcrudpapeleria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636598226606:android:99de10283252a6ff72673f",
+        "android_client_info": {
+          "package_name": "com.example.crudpapeleriao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8VFYSU6YWYNfws3hGyiHZWgYXPJdBXlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
